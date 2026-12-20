@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "qNPFTcc0x+0=",
+  "dgSpecHash": "aJw5u/0TfpE=",
   "success": true,
-  "projectFilePath": "/home/erik/devtalles-cursos/TaskMasterApi/TaskMasterApi.csproj",
+  "projectFilePath": "/home/erik/devtalles-cursos/TaskMasterAPI/TaskMasterAPI.csproj",
   "expectedPackageFiles": [
     "/home/erik/.nuget/packages/microsoft.extensions.apidescription.server/10.0.0/microsoft.extensions.apidescription.server.10.0.0.nupkg.sha512",
     "/home/erik/.nuget/packages/microsoft.openapi/3.11.0/microsoft.openapi.3.11.0.nupkg.sha512",

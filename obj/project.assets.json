@@ -453,11 +453,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "/home/erik/devtalles-cursos/TaskMasterApi/TaskMasterApi.csproj",
-      "projectName": "TaskMasterApi",
-      "projectPath": "/home/erik/devtalles-cursos/TaskMasterApi/TaskMasterApi.csproj",
+      "projectUniqueName": "/home/erik/devtalles-cursos/TaskMasterAPI/TaskMasterAPI.csproj",
+      "projectName": "TaskMasterAPI",
+      "projectPath": "/home/erik/devtalles-cursos/TaskMasterAPI/TaskMasterAPI.csproj",
       "packagesPath": "/home/erik/.nuget/packages/",
-      "outputPath": "/home/erik/devtalles-cursos/TaskMasterApi/obj/",
+      "outputPath": "/home/erik/devtalles-cursos/TaskMasterAPI/obj/",
       "projectStyle": "PackageReference",
       "configFilePaths": [
         "/home/erik/.nuget/NuGet/NuGet.Config"

@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("TaskMasterApi")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+cce75637c406d7f80dac7439d587e24f4e616b17")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+903c792d7db5d786f65e5b7a4419deffcb78cb93")]
 [assembly: System.Reflection.AssemblyProductAttribute("TaskMasterApi")]
 [assembly: System.Reflection.AssemblyTitleAttribute("TaskMasterApi")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
