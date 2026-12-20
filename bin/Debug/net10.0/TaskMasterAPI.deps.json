@@ -18,8 +18,7 @@
         "runtime": {
           "lib/net8.0/Microsoft.OpenApi.dll": {
             "assemblyVersion": "3.11.0.0",
-            "fileVersion": "3.11.0.0",
-            "localPath": "Microsoft.OpenApi.dll"
+            "fileVersion": "3.11.0.0"
           }
         }
       },
@@ -37,8 +36,7 @@
         "runtime": {
           "lib/net10.0/Swashbuckle.AspNetCore.Swagger.dll": {
             "assemblyVersion": "11.0.1.0",
-            "fileVersion": "11.0.1.3345",
-            "localPath": "Swashbuckle.AspNetCore.Swagger.dll"
+            "fileVersion": "11.0.1.3345"
           }
         }
       },
@@ -49,8 +47,7 @@
         "runtime": {
           "lib/net10.0/Swashbuckle.AspNetCore.SwaggerGen.dll": {
             "assemblyVersion": "11.0.1.0",
-            "fileVersion": "11.0.1.3345",
-            "localPath": "Swashbuckle.AspNetCore.SwaggerGen.dll"
+            "fileVersion": "11.0.1.3345"
           }
         }
       },
@@ -58,8 +55,7 @@
         "runtime": {
           "lib/net10.0/Swashbuckle.AspNetCore.SwaggerUI.dll": {
             "assemblyVersion": "11.0.1.0",
-            "fileVersion": "11.0.1.3345",
-            "localPath": "Swashbuckle.AspNetCore.SwaggerUI.dll"
+            "fileVersion": "11.0.1.3345"
           }
         }
       }
