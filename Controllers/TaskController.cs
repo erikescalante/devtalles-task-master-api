@@ -48,4 +48,15 @@ public class TaskController : ControllerBase
         task.UpdatedAt = DateTime.Now;
         return task;
     }
+
+    [HttpDelete]
+    [Route("{id:int}")]
+    public ActionResult<Models.Task> DeleteTask(int id)
+    {
+        Models.Task? task = TaskDataStore.Current.Tasks.FirstOrDefault(t => t.Id == id);
+        if (task is null) return NotFound("404: Task not found");
+
+        TaskDataStore.Current.Tasks.Remove(task);
+        return NoContent();
+    }
 }
