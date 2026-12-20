@@ -35,4 +35,17 @@ public class TaskController : ControllerBase
         TaskDataStore.Current.Tasks.Add(newTask);
         return Ok(newTask);
     }
+
+    [HttpPut]
+    [Route("{id:int}")]
+    public ActionResult<Models.Task> UpdateTask(int id, TaskInsert taskInsert)
+    {
+        Models.Task? task = TaskDataStore.Current.Tasks.FirstOrDefault(t => t.Id == id);
+        if (task is null) return NotFound("404: Task not found");
+
+        task.Title = taskInsert.Title;
+        task.Description = taskInsert.Description;
+        task.UpdatedAt = DateTime.Now;
+        return task;
+    }
 }
