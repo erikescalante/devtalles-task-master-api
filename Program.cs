@@ -1,7 +1,10 @@
 WebApplicationBuilder builder = WebApplication.CreateBuilder(args);
 
 builder.Services.AddEndpointsApiExplorer();
-builder.Services.AddSwaggerGen();
+builder.Services.AddSwaggerGen(options =>
+{
+    options.CustomSchemaIds(type => type.FullName);
+}); // Lambda expression solves Task (redundant) class name problem
 builder.Services.AddControllers();
 
 WebApplication app = builder.Build();

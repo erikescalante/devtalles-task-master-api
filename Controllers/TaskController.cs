@@ -1,5 +1,7 @@
 using Microsoft.AspNetCore.Mvc;
+using TaskMasterAPI.Models;
 using TaskMasterAPI.Services;
+using Task = System.Threading.Tasks.Task;
 
 namespace TaskMasterAPI.Controllers;
 
@@ -10,7 +12,7 @@ public class TaskController : ControllerBase
     [HttpGet]
     public ActionResult<IEnumerable<Task>> GetTasks() => Ok(TaskDataStore.Current.Tasks);
     
-    [HttpGet("{id}")]
+    [HttpGet("{id:int}")]
     public ActionResult<Models.Task> GetTask(int id)
     {
         Models.Task? task = TaskDataStore.Current.Tasks.FirstOrDefault(t => t.Id == id);
@@ -19,4 +21,18 @@ public class TaskController : ControllerBase
         return Ok(task);
     }
 
+    [HttpPost]
+    public ActionResult<Models.Task> CreateTask(TaskInsert taskInsert)
+    {
+        var newTask = new Models.Task
+        {
+            Id = TaskDataStore.Current.Tasks.Max(t => t.Id) + 1,
+            CreatedAt = DateTime.Now,
+            UpdatedAt = DateTime.Now,
+            Title = taskInsert.Title,
+            Description = taskInsert.Description
+        };
+        TaskDataStore.Current.Tasks.Add(newTask);
+        return Ok(newTask);
+    }
 }
