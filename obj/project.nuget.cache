@@ -1,0 +1,14 @@
+{
+  "version": 2,
+  "dgSpecHash": "jG/tGPPWXJk=",
+  "success": true,
+  "projectFilePath": "/home/erik/devtalles-cursos/TaskMasterApi/TaskMasterApi.csproj",
+  "expectedPackageFiles": [
+    "/home/erik/.nuget/packages/microsoft.aspnetcore.openapi/10.0.15/microsoft.aspnetcore.openapi.10.0.15.nupkg.sha512",
+    "/home/erik/.nuget/packages/microsoft.openapi/2.13.0/microsoft.openapi.2.13.0.nupkg.sha512",
+    "/home/erik/.nuget/packages/microsoft.netcore.app.ref/10.0.15/microsoft.netcore.app.ref.10.0.15.nupkg.sha512",
+    "/home/erik/.nuget/packages/microsoft.aspnetcore.app.ref/10.0.15/microsoft.aspnetcore.app.ref.10.0.15.nupkg.sha512",
+    "/home/erik/.nuget/packages/microsoft.netcore.app.host.linux-x64/10.0.15/microsoft.netcore.app.host.linux-x64.10.0.15.nupkg.sha512"
+  ],
+  "logs": []
+}
